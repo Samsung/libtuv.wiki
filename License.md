@@ -8,7 +8,7 @@ libtuv is open source software under the [Apache 2.0 license](https://www.apache
 
 ### libuv license
 
-libtuv is refactored from [libuv](https://github.com/libuv/libuv) in source level. All source from libuv includes both above Apache 2.0 license and below license
+libtuv is refactored from [libuv](https://github.com/libuv/libuv) in source level. All source from libuv includes both above Apache 2.0 license and below libuv's license
 
 > Copyright Joyent, Inc. and other Node contributors. All rights reserved.
 Permission is hereby granted, free of charge, to any person obtaining a copy
