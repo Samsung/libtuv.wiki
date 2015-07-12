@@ -1,6 +1,6 @@
 ### Overview
 
-libtuv is multi-platform **tiny event library** refactored from [libuv](https://github.com/libuv/libuv) for IoT.js and embedded system.
+**libtuv** is multi-platform **tiny event library** refactored from [libuv](https://github.com/libuv/libuv) for IoT.js and embedded system.
 
 ### Features
 
