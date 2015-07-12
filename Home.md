@@ -1,0 +1,23 @@
+### Overview
+
+libtuv is multi-platform **tiny event library** based on [libuv](https://github.com/libuv/libuv) for IoT.js and embedded system.
+
+### Features
+
+* loop (working)
+* idle (working)
+* timer (working)
+* poll
+* tcp
+* udp
+* fs
+* thread
+* ...
+
+### Supported target platforms
+
+* i686-linux (Ubuntu Linux 14.04 on Intel core) (working)
+* armv7l-linux (Raspbian on Raspberry Pi 2)
+* armv7m-nuttx (NuttX on STM32F4-discovery)
+* ...
+
