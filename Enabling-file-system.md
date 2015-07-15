@@ -16,6 +16,6 @@ Threadpool of `worker`
 
 #### async and io
 * `sync` is used to handle `work done`
-* inside async is `io` with uv__io_t structure for holding cb and watch fd
-* `worker` calls `uv_async_send` which calls `uv__async_send()` to write one byte to wa->wfd to signal
+* inside async is `io` with `uv__io_t` structure for holding cb and watch fd
+* `worker` calls `uv_async_send` which calls `uv__async_send()` to write one byte to `wa->wfd` to signal
 * this is watched in `uv__io_poll()` with `uv__epoll_pwait()` and `cb` will be called which is `done`
