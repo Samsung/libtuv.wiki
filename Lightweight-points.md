@@ -5,6 +5,6 @@ Lightweight points of libtuv from libuv for IoT
    * with not much concurrent connection to handle we may run in sync mode
    * maybe can remove threadpool, async, io, threadpool, thread
 * `events` array size in `uv__io_poll` to reduce stack size
-   * size is 1024 for linux which becomes 12KB or 16KB in linux, but can quite large for embed system
+   * size is 1024 for linux which becomes 12KB or 16KB in linux, but can be relatively quite large for embedded systems
 * and...
 
