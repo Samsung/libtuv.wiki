@@ -21,5 +21,10 @@
 * armv-nuttx (NuttX on STM32F4-discovery)
 * ...
 
+### Building
+
 Read https://github.com/Samsung/libtuv/wiki/How-to-Build for building libtuv
 
+### License
+
+Read https://github.com/Samsung/libtuv/wiki/License for license of libtuv
