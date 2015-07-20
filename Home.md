@@ -17,7 +17,7 @@
 ### Supported target platforms
 
 * i686-linux (Ubuntu Linux 14.04 on Intel core) (working)
-* armv7l-linux (Raspbian on Raspberry Pi 2)
-* armv7m-nuttx (NuttX on STM32F4-discovery)
+* armv-linux (Raspbian on Raspberry Pi 2) (working)
+* armv-nuttx (NuttX on STM32F4-discovery)
 * ...
 
