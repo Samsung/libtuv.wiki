@@ -5,19 +5,19 @@ Current build host for libtuv
 
 ### Build tools installation
 
-* Host build
+##### Host build
 ```
 sudo apt-get install build-essential cmake
 ```
 
-* Cross compiler for Raspberry Pi 2
+##### Cross compiler for Raspberry Pi 2
 ```
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ```
 
 ### Build and run test
 
-* for x86 linux (Ubuntu 14.04)
+##### for x86 linux (Ubuntu 14.04)
 ```
 make
 ./build/i686-linux/debug/bin/tuvtester
@@ -25,7 +25,7 @@ make
 ./build/x86_64-linux/debug/bin/tuvtester
 ```
 
-* for arm-linux (Raspberry Pi 2)
+##### for arm-linux (Raspberry Pi 2)
 ```
 TUV_PLATFORM=arm-linux TUV_BOARD=rpi2 make
 scp ./build/arm-linux/debug/bin/tuvtester pi@(your rpi2 IP addr):/home/pi/.
