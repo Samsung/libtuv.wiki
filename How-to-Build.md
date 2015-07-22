@@ -15,6 +15,9 @@ sudo apt-get install build-essential cmake
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ```
 
+##### Cross compiler for STM32F4-Discovery
+* Please read https://launchpad.net/gcc-arm-embedded/4.8/4.8-2014-q3-update
+
 ### Build and run test
 
 ##### for x86 linux (Ubuntu 14.04)
