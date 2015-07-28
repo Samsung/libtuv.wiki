@@ -11,6 +11,9 @@
 * void uv_unref(uv_handle_t*);
 * int uv_is_active(const uv_handle_t* handle);
 * void uv_close(uv_handle_t* handle, uv_close_cb close_cb);
+* void uv_deinit(uv_loop_t* loop, uv_handle_t* handle);
+   * new; explicitly de-init handle so that loop can be closed correctly.
+   * call before uv_loop_close() 
 
 #### idle
 * int uv_idle_init(uv_loop_t* loop, uv_idle_t* handle);
