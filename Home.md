@@ -11,6 +11,7 @@
 * timer (working)
 * poll
 * tcp
+   * Enabling tcp
 * udp
 * fs (working)
    * [Enabling file system](https://github.com/Samsung/libtuv/wiki/Enabling-file-system)
