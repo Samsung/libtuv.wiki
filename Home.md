@@ -6,14 +6,14 @@
 
 ### Features
 
-* loop (working)
-* idle (working)
-* timer (working)
+* loop (working: linux, nuttx)
+* idle (working: linux, nuttx)
+* timer (working: linux, nuttx)
 * poll
-* tcp
+* tcp (working: linux)
    * Enabling tcp
 * udp
-* fs (working)
+* fs (working: linux)
    * [Enabling file system](https://github.com/Samsung/libtuv/wiki/Enabling-file-system)
 * thread
 * ...
