@@ -9,7 +9,7 @@
 * loop (working: linux, nuttx)
 * idle (working: linux, nuttx)
 * timer (working: linux, nuttx)
-* poll
+* poll (working: linux)
 * tcp (working: linux)
    * Enabling tcp
 * udp
