@@ -42,6 +42,6 @@ Read [License](https://github.com/Samsung/libtuv/wiki/License) for license of li
 
 To contribute to the libuv Project (such as reporting bugs and submitting patches):
 
-* Follow the [Development Process (same as IoT.js)](https://github.com/Samsung/iotjs/wiki/Development-Process) and [GitHub contributor guidelines](https://guides.github.com/activities/contributing-to-open-source/).
-* Add the [libuv DCO signoff](https://github.com/Samsung/libtuv/wiki/libtuv-Developer's-Certificate-of-Origin-1.0) to each commit message during development.
+* Follow the [IoT.js Development Process](https://github.com/Samsung/iotjs/wiki/Development-Process) and [GitHub contributor guidelines](https://guides.github.com/activities/contributing-to-open-source/).
+* Add the [litbuv DCO signoff](https://github.com/Samsung/libtuv/wiki/libtuv-Developer's-Certificate-of-Origin-1.0) to each commit message during development.
 
