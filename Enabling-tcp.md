@@ -41,3 +41,22 @@ struct uv_tcp_s {
 
 9) uv_run()
 
+
+### listen in server
+
+1) uv_tcp_init()
+
+2) uv_tcp_bind()
+
+3) uv_listen()
+ * calls uv_tcp_listen()
+4) uv_tcp_listen()
+ * calls maybe_new_socket()
+ * calls listen()
+ * calls uv__io_start with uv__server_io
+   * adds to loop watchers
+ * uv__handle_start()
+
+5) uv__server_io()
+ * calls uv__io_start() with UV__POLLIN
+ * 
