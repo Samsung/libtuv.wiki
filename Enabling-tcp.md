@@ -40,6 +40,8 @@ struct uv_tcp_s {
  * adds watcher to loop->watcher_queue
 
 9) uv_run()
+ * in uv__stream_io(), calls uv__stream_connect() if stream->connect_req exist
+ * in uv__stream_connect(), `req` callback is called
 
 
 ### listen in server
