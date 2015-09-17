@@ -3,3 +3,4 @@
 * shutdown()
 * getaddrinfo()
 * ftruncate()
+* fstat
