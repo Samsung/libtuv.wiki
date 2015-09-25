@@ -18,7 +18,8 @@ struct uv_tcp_s {
  * calls uv__io_init() with stream->io_watcher and callback `uv__stream_io()`
 
 3) uv__io_init()
- 
+
+
 4) uv_tcp_open()
  * calls uv__stream_open()
 
