@@ -11,7 +11,8 @@
 * void uv_unref(uv_handle_t*);
 * int uv_is_active(const uv_handle_t* handle);
 * void uv_close(uv_handle_t* handle, uv_close_cb close_cb);
-* void uv_deinit(uv_loop_t* loop, uv_handle_t* handle);
+* void uv_walk(uv_loop_t* loop, uv_walk_cb walk_cb, void* arg);
+* void uv_deinit(uv_loop_t* loop, uv_handle_t* handle);
    * new; explicitly de-init handle so that loop can be closed correctly.
    * call before uv_loop_close() 
 
@@ -108,7 +109,14 @@
 * int uv_rwlock_trywrlock(uv_rwlock_t* rwlock);
 * void uv_rwlock_wrunlock(uv_rwlock_t* rwlock);
 
-#### thread pool
+#### thread pool and work schedule
 
 * int uv_queue_work(uv_loop_t* loop, uv_work_t* req,  uv_work_cb work_cb, uv_after_work_cb after_work_cb);
+
+#### request
+
 * int uv_cancel(uv_req_t* req);
+
+#### miscellaneous utilities
+
+* uv_buf_t uv_buf_init(char* base, unsigned int len);
