@@ -15,7 +15,7 @@
 * udp
 * fs (working: linux, nuttx)
    * [Enabling file system](https://github.com/Samsung/libtuv/wiki/Enabling-file-system)
-* thread (working: linux, nuttx)
+* thread (working: linux, nuttx, mbed:emulation)
 * worker (working: linux, nuttx)
 * ...
 
