@@ -31,9 +31,9 @@ Read [How to Build](https://github.com/Samsung/libtuv/wiki/How-to-Build) for bui
 ##### Supported target platforms
 
 * i686-linux (Ubuntu Linux 14.04 on Intel core) (working)
-* armv-linux (Raspbian on Raspberry Pi 2) (working)
-* armv-nuttx (NuttX on STM32F4-discovery)
-* ...
+* arm-linux (Raspbian on Raspberry Pi 2) (working)
+* arm-nuttx (NuttX on STM32F4-discovery) (working)
+* arm-mbed (mbed on FRDM-K64F) (in development)
 
 ### License
 
