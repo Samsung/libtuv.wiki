@@ -30,3 +30,11 @@ uv__stream_io() at uv_unix_stream.c:503 0x8074030
 uv__io_poll() at uv_linux_io.c:236 0x8076c42	
 uv_run() at uv_run.c:167 0x806c538	
 ```
+and then for io watcher
+```
+after_shutdown() at echo_server.c:81 0x8064997	
+uv__drain() at uv_unix_stream.c:412 0x8073d22	
+uv__stream_io() at uv_unix_stream.c:531 0x80740df	
+uv__io_poll() at uv_linux_io.c:236 0x8076c42	
+uv_run() at uv_run.c:167 0x806c538	
+```
