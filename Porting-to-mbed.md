@@ -11,7 +11,11 @@ hum...
 
 ##### poll()
 
-Use `onreadble`, `onsent` and `ondisconnect` callback.
+file descriptor? mbed don't have this
+* emulate with object index.
+* can have problems. fix when it happens.
+
+for network, `onreadble`, `onsent` and `ondisconnect` callback.
 
 ##### shutdown ?
 
