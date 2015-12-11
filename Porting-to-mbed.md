@@ -38,3 +38,12 @@ uv__stream_io() at uv_unix_stream.c:531 0x80740df
 uv__io_poll() at uv_linux_io.c:236 0x8076c42	
 uv_run() at uv_run.c:167 0x806c538	
 ```
+
+##### connect()
+
+* mbed socket connect is async. uv handles `EINPROGRESS` as `not a problem`, so return -1 with `EINPROGRESS`
+* connection starts at `uv__tcp_connect()`
+* this is monitored with io with `uv__tcp_connect`
+* when `poll` detects connection, `uv__stream_connect()` is called through `uv__stream_io()`
+* connection state is checked with `tuvp_getsockopt()` so, must implement `SOL_SOCKET` + `SO_ERROR`
+
