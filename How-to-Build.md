@@ -14,6 +14,18 @@ sudo apt-get install build-essential cmake
 ```
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ```
+Raspbian Jessie used with Noobs image older than 1.9 require different compiler form Raspberry Pi repository.
+* Please clone: https://github.com/raspberrypi/tools
+
+The 64-bit version of compiler for Linux is in folder:
+```
+tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64
+```
+
+When you reconfigure your machine to use this compiler:
+```
+$export PATH="tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64/bin:$PATH"
+```
 
 ##### Cross compiler for STM32F4-Discovery
 * Please read https://launchpad.net/gcc-arm-embedded/4.8/4.8-2014-q3-update
@@ -28,15 +40,29 @@ make
 ./build/x86_64-linux/debug/bin/tuvtester
 ```
 
-##### for arm-linux (Raspberry Pi 2)
+##### for Raspberry Pi 2
+
+
+###### for arm-linux
+
 ```
 TUV_PLATFORM=arm-linux TUV_BOARD=rpi2 make
+```
+
+###### for armhf-linux (Raspbian Jessie)
+```
+TUV_PLATFORM=armhf-linux TUV_BOARD=rpi2 make
+```
+
+###### Testing at Raspberry Pi:
+```
 scp ./build/arm-linux/debug/bin/tuvtester pi@(your rpi2 IP addr):/home/pi/.
 ```
 and in your RPi2 shell
 ```
 ./tuvtester
 ```
+
 
 ##### for arm-nuttx (STM32F4-Discovery)
 ```
@@ -79,6 +105,8 @@ support platform + board
    * x86 64bit linux
 * `TUV_PLATFORM=arm-linux TUV_BOARD=rpi2`
    * arm linux on raspberry pi 2
+* `TUV_PLATFORM=armhf-linux TUV_BOARD=rpi2`
+   * armhf linux on raspberry pi 2 (Raspbian Jessie)
 * `TUV_PLATFORM=arm-nuttx TUV_BOARD=stm32f4disco`
    * arm nuttx on STM32F4-Discovery with BB
 * `TUV_PLATFORM=arm-mbed TUV_BOARD=mbedk64f`
