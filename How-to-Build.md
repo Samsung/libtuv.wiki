@@ -51,7 +51,7 @@ TUV_PLATFORM=arm-linux TUV_BOARD=rpi2 make
 
 ###### for armhf-linux (Raspbian Jessie)
 ```
-TUV_PLATFORM=armhf-linux TUV_BOARD=rpi2 make
+TUV_PLATFORM=armhf-linux make
 ```
 
 ###### Testing at Raspberry Pi:
