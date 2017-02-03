@@ -1,7 +1,8 @@
 ### Build host
 
 Current build host for libtuv
-* Ubuntu 14.04 
+* Ubuntu 14.04
+* Ubuntu 16.04
 
 ### Build tools installation
 
@@ -105,7 +106,7 @@ support platform + board
    * x86 64bit linux
 * `TUV_PLATFORM=arm-linux TUV_BOARD=rpi2`
    * arm linux on raspberry pi 2
-* `TUV_PLATFORM=armhf-linux TUV_BOARD=rpi2`
+* `TUV_PLATFORM=armhf-linux`
    * armhf linux on raspberry pi 2 (Raspbian Jessie)
 * `TUV_PLATFORM=arm-nuttx TUV_BOARD=stm32f4disco`
    * arm nuttx on STM32F4-Discovery with BB
