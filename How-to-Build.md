@@ -31,6 +31,14 @@ $export PATH="tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64/bin:
 ##### Cross compiler for STM32F4-Discovery
 * Please read https://launchpad.net/gcc-arm-embedded/4.8/4.8-2014-q3-update
 
+##### Cross compiler for Tizen
+Since Tizen uses soft-float ABI, gnueabi toolchain is needed:
+
+```
+sudo apt-get install gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
+```
+
+
 ### Build and run test
 
 ##### for x86 linux (Ubuntu 14.04)
@@ -82,6 +90,26 @@ make -f Makefile.mbedk64f
 to flash (actually it copies binary image file to mounted folder)
 ```
 make -f Makefile.mbedk64f flash
+```
+
+##### for ARTIK10
+
+###### for arm-tizen
+
+```
+TUV_PLATFORM=arm-tizen TUV_BOARD=artik10 make
+```
+###### Testing:
+transfer tuvtester to the device:
+```
+sdb push ./build/arm-linux/debug/bin/tuvtester /home/owner/tuv/
+sdb push ./test/resources /home/owner/tuv/test/resources
+```
+and run it in the ARTIK shell
+```
+sdb shell
+cd /home/owner/tuv
+./tuvtester
 ```
 
 
