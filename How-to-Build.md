@@ -75,7 +75,7 @@ and in your RPi2 shell
 
 ##### for arm-nuttx (STM32F4-Discovery)
 ```
-TUV_PLATFORM=arm-nuttx TUV_BOARD=stm32f4disco TUV_SYSTEMROOT=/.../nuttx/nuttx make
+TUV_PLATFORM=arm-nuttx TUV_BOARD=stm32f4dis TUV_SYSTEMROOT=/.../nuttx/nuttx make
 ```
 Where `/.../nuttx/nuttx` should be absolute path to nuttx where `.config` resides, please change to your system configuration. 
 At the end of build, it'll copy libtuv.a and libtuvtester.a, tester in library form, to /.../nuttx/nuttx/lib folder.
